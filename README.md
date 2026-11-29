@@ -52,8 +52,9 @@ A request for an article with `Accept: text/markdown` also gets the Markdown ver
 | Path                    | What it is                                         |
 | ----------------------- | -------------------------------------------------- |
 | `app/(home)`            | The home page, listing articles by category        |
+| `app/(home)/residence-care` | The Residence Care download page for tenants   |
 | `app/(docs)/[...slug]`  | Article pages, at the site root                    |
 | `app/api/search`        | Search (Fumadocs default, built from the articles) |
 | `app/llms.*`            | The files for agents above                         |
 | `lib/source.ts`         | The content source and the `llms.txt` setup        |
-| `lib/shared.ts`         | Site name and URL                                  |
+| `lib/shared.ts`         | Site name and URL, and the app's Android link      |
