@@ -8,7 +8,7 @@ export const docsImageRoute = '/og/docs';
 
 /** The Android build of Residence Care. Swap it here when a new build is out. */
 export const residenceCareAndroidUrl =
-  'https://expo.dev/accounts/icarusautomation/projects/residence-care/builds/dce5953a-0767-4958-8ce8-c83ac8ec843e';
+  'https://expo.dev/accounts/icarusautomation/projects/residence-care/builds/d9172c37-62bc-4541-9b3a-7c44db2a18b9';
 
 const getImageUrl = createGetUrl(docsImageRoute);
 

@@ -37,15 +37,18 @@ also gives each one a plain Markdown form for the files below.
 
 ## For AI agents
 
-Generated at build time from the same MDX, so new articles appear without manual edits:
+Generated at build time from the same MDX, so new articles appear without manual edits. The
+Residence Care page is not MDX: its words live in `lib/residence-care.ts`, and these files add it
+under "Apps". Kit reads `/llms.txt` to know every help page there is.
 
 | Path                       | What it is                                               |
 | -------------------------- | -------------------------------------------------------- |
-| `/llms.txt`                | Every article by category: title, URL and description    |
-| `/<article>.md`            | One article as clean Markdown, FAQ answers in full       |
-| `/llms-full.txt`           | Every article in one file                                |
+| `/llms.txt`                | Every article by category, then Residence Care           |
+| `/<article>.md`            | One article as clean Markdown, FAQ answers in full; also `/residence-care.md` |
+| `/llms-full.txt`           | Every article in one file, Residence Care last           |
 
-A request for an article with `Accept: text/markdown` also gets the Markdown version (`proxy.ts`).
+A request for an article or `/residence-care` with `Accept: text/markdown` also gets the Markdown
+version (`proxy.ts`).
 
 ## Layout
 
@@ -58,3 +61,4 @@ A request for an article with `Accept: text/markdown` also gets the Markdown ver
 | `app/llms.*`            | The files for agents above                         |
 | `lib/source.ts`         | The content source and the `llms.txt` setup        |
 | `lib/shared.ts`         | Site name and URL, and the app's Android link      |
+| `lib/residence-care.ts` | The Residence Care page's words, and its Markdown  |

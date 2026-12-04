@@ -20,6 +20,6 @@ export default function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // articles only: not the home page, the Residence Care page, files with an extension, or the app's own routes
-  matcher: ['/((?!api/|og/|llms\\.mdx/|_next/|residence-care$)[^.]+)'],
+  // articles and the Residence Care page: not the home page, files with an extension, or the app's own routes
+  matcher: ['/((?!api/|og/|llms\\.mdx/|_next/)[^.]+)'],
 };
